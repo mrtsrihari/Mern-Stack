@@ -5,23 +5,11 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Launch Integrated Browser",
+            "type": "chrome",
             "request": "launch",
-            "type": "editor-browser",
+            "name": "Launch Chrome against localhost",
             "url": "http://localhost:8080",
             "webRoot": "${workspaceFolder}"
-        },
-        {
-            "name": "Attach to Integrated Browser",
-            "request": "attach",
-            "type": "editor-browser",
-            "webRoot": "${workspaceFolder}"
-        },
-        {
-            "type": "editor-browser",
-            "request": "launch",
-            "name": "Open index.html",
-            "url": "file:///home/mrtsrihari/Desktop/placement%20training/index.html"
         }
     ]
 }

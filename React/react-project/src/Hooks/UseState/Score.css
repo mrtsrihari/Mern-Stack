@@ -1,0 +1,14 @@
+.score-box {
+    width: 300px;
+    padding: 20px;
+    margin: 50px auto;
+    border: 2px solid black;
+    border-radius: 10px;
+    text-align: center;
+}
+
+button {
+    margin: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
